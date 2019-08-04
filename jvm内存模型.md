@@ -9,6 +9,7 @@ JVM栈由堆、栈、本地方法栈、方法区等部分组成
 •	老年代。用于存放新生代中经过多次垃圾回收仍然存活的对象
 
 •	持久带（Permanent Space）实现方法区，主要存放所有已加载的类信息，方法信息，常量池等等。可通过-XX:PermSize和-XX:MaxPermSize来指定持久带初始化值和最大值。Permanent Space并不等同于方法区，只不过是Hotspot JVM用Permanent Space来实现方法区而已，有些虚拟机没有Permanent Space而用其他机制来实现方法区
+
 常用jvm配置
 
 •	-Xmx:最大堆内存,如：-Xmx512m
